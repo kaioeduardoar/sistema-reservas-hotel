@@ -14,17 +14,13 @@ public class Quarto {
 		this.diaria = diaria;
 		this.disponivel = disponivel;
 	}
-	
-	
-	
+		
 	public void ocupar() {
 		setDisponivel(false);
 	}
 	public void liberar() {
 		setDisponivel(true);
 	}
-	
-	
 	
 	public int getNumero() {
 		return numero;
@@ -37,6 +33,10 @@ public class Quarto {
 	}
 	public boolean isDisponivel() {
 		return disponivel;
+	}
+	
+	public TipoQuarto getTipoQuarto() {
+	    return tipo;
 	}
 	
 	public void setNumero(int numero) {
