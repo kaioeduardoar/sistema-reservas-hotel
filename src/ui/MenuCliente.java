@@ -53,12 +53,9 @@ public class MenuCliente extends Menu {
 
         char sexo = lerSexo();
 
-        Cliente cliente = hotel.clienteService.cadastrarCliente(
-            nome, cpf, idade, sexo
-        );
+        hotel.clienteService.cadastrarCliente(nome, cpf, idade, sexo);
 
         System.out.println("\nCliente cadastrado com sucesso!");
-        System.out.println("ID: " + cliente.getId());
 
         pausar();
     }
@@ -77,7 +74,6 @@ public class MenuCliente extends Menu {
         } else {
             for (Cliente c : clientes) {
                 System.out.println("----------------------------");
-                System.out.println("ID: " + c.getId());
                 System.out.println("Nome: " + c.getNome());
                 System.out.println("CPF: " + c.getCpf());
                 System.out.println("Idade: " + c.getIdade());

@@ -11,11 +11,13 @@ public class QuartoService {
 	public ArrayList<Quarto> listarQuartos(){
 		return quartos;
 	}
+
 	public Quarto adicionarQuarto(int numero, TipoQuarto tipo, double diaria, boolean disponivel){
 		Quarto quarto = new Quarto(numero, tipo, diaria, disponivel);
 		quartos.add(quarto);
 		return quarto;
 	}
+	
 	public Quarto excuirQuarto(int numero){
 		for (Quarto q : quartos){
 			if(numero == q.getNumero()){
@@ -25,6 +27,7 @@ public class QuartoService {
 		}
 		return null;
 	}
+	
 	// Retorna um Quarto cadastrado pelo Numero ou null se não encontrar
 	public Quarto buscarQuarto(int numero) {
 	    for (Quarto q : quartos) {
@@ -34,6 +37,7 @@ public class QuartoService {
 	    }
 	    return null;
 	}
+	
 	public Quarto buscarQuartoDisponivel(int numero){
 		Quarto q = buscarQuarto(numero);
 		if (q != null && q.isDisponivel()){
@@ -41,6 +45,7 @@ public class QuartoService {
 		}
 		return null;
 	}
+	
 	// Retorna todos os quartos disponíveis
 	public ArrayList<Quarto> buscarQuartosDisponiveis() {
 		ArrayList<Quarto> quartosDisponiveis = new ArrayList<Quarto>();

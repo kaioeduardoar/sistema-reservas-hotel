@@ -1,14 +1,12 @@
 package model;
 
 public class Cliente {
-	private int id;
 	private String nome;
 	private String cpf;
 	private int idade;
 	private char sexo;
 	
-	public Cliente(int id, String nome, String cpf, int idade, char sexo) {
-		this.id = id;
+	public Cliente(String nome, String cpf, int idade, char sexo) {
 		this.nome = nome;
 		this.cpf = cpf;
 		this.idade = idade;
@@ -27,9 +25,6 @@ public class Cliente {
 	public char getSexo() {
 		return sexo;
 	}
-	public int getId() {
-		return id;
-	}
 	
 	
 	public void setNome(String nome) {
@@ -43,8 +38,5 @@ public class Cliente {
 	}
 	public void setSexo(char sexo) {
 		this.sexo = sexo;
-	}
-	public void setId(int id) {
-		this.id = id;
 	}
 }

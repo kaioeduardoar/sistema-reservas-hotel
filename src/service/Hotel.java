@@ -12,11 +12,9 @@ public class Hotel {
 	// cria 5 Clientes e 5 Quartos para testes
  	public void testeData() {
 		for(int i = 0; i < 5; i++) {
-			clienteService.listarClientes().add(new Cliente(999+i, "Clone Name "+i, "999"+i, 18+i, (i%2==0)?'M':'F'));
+			clienteService.listarClientes().add(new Cliente("Clone Name "+i, "999"+i, 18+i, (i%2==0)?'M':'F'));
 			quartoService.listarQuartos().add(new Quarto(100+i, TipoQuarto.CASAL, 30+i*3, true));
 		}
 	}
-	public Hotel() {
-
-	}
+	
 }
